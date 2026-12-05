@@ -8,19 +8,19 @@ These are original AI-assisted engineering samples. They are not previous commer
 |---|---:|---|---|
 | [Gutenberg Notice Toolkit](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit) | 15/15 | Source verified | Editor, front-end rendering, keyboard and responsive browser tests |
 | [WordPress Diagnostics Toolkit](https://github.com/TahrimNaziat/wordpress-diagnostics-toolkit) | 6/6 | Source verified | WordPress administrator/subscriber access and dashboard behavior |
-| [WooCommerce Integration Toolkit](https://github.com/TahrimNaziat/woocommerce-integration-toolkit) | 12/12 | Source verified | Live webhook contract, HTTP adapter and concurrency |
+| [WooCommerce Integration Toolkit](https://github.com/TahrimNaziat/woocommerce-integration-toolkit) | 15/15 | Source verified | Live webhook contract, HTTP adapter and production load testing |
 | [WordPress AI Content Assistant](https://github.com/TahrimNaziat/wordpress-ai-content-assistant) | 7/7 | Source verified | WordPress form, nonce, capability and provider error handling |
 | [Laravel AI Document Extractor](https://github.com/TahrimNaziat/laravel-ai-document-extractor) | 8/8 | Documentation only; local prototype | Source publication, Laravel runtime and HTTP adapter |
-| [Business Automation Toolkit](https://github.com/TahrimNaziat/business-automation-toolkit) | 4/4 | Source verified | Real receiver contracts and crash/concurrency recovery |
+| [Business Automation Toolkit](https://github.com/TahrimNaziat/business-automation-toolkit) | 5/5 | Source verified | Real receiver contracts, operational reconciliation and multi-worker recovery |
 
 ## Evidence
 
-- 52 isolated checks passed locally: 44 for the five source-published projects and eight for the unpublished extraction prototype.
+- 56 distinct local checks passed: 48 for the five source-published projects and eight for the unpublished extraction prototype.
 - PHP 8.4.24, Node.js 22.16.0 and Python 3.13.5 were used for the local checks.
 - Git blob hashes of 18 published executable, configuration, style and test files were compared with the tested local copies; all matched.
 - Gutenberg standalone PHP tests are restricted to CLI execution.
-- Three additional standalone Chromium viewport scenarios passed at 375px, 768px and 1280px using the real PHP template and CSS with WordPress API doubles. See [browser smoke-test evidence](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit/blob/main/BROWSER-TESTS.md). These are separate from the 52 isolated checks; live editor and theme tests remain pending.
-- The WooCommerce fixture processes 30 unique synthetic orders twice, retaining exactly 30 records.
+- Three additional standalone Chromium viewport scenarios passed at 375px, 768px and 1280px using the real PHP template and CSS with WordPress API doubles. See [browser smoke-test evidence](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit/blob/main/BROWSER-TESTS.md). These are separate from the 56 local checks; live editor and theme tests remain pending.
+- The WooCommerce fixture processes 30 unique synthetic orders twice, retaining exactly 30 records. A separate four-process concurrency fixture passed three independent runs, preserving exactly 30 orders across 120 initial deliveries and mixed-version replay. The Python interruption test verifies a persisted in-flight claim is not replayed. The two new published test files match the local tested Git blob hashes.
 - No live AI API requests were made during verification.
 
 Each published project provides reproduction instructions and a local test report. No live platform acceptance test, paid provider call, production deployment, commercial performance claim or accessibility certification is implied by these results.
