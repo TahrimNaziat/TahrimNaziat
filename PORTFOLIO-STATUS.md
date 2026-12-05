@@ -1,0 +1,29 @@
+# Portfolio verification
+
+**Verification date:** 2026-12-05
+
+These are original AI-assisted engineering samples. They are not previous commercial engagements or production-ready products.
+
+| Project | Isolated checks passed | Publication | Outstanding validation |
+|---|---:|---|---|
+| [Gutenberg Notice Toolkit](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit) | 15/15 | Source verified | Editor, front-end rendering, keyboard and responsive browser tests |
+| [WordPress Diagnostics Toolkit](https://github.com/TahrimNaziat/wordpress-diagnostics-toolkit) | 6/6 | Source verified | WordPress administrator/subscriber access and dashboard behavior |
+| [WooCommerce Integration Toolkit](https://github.com/TahrimNaziat/woocommerce-integration-toolkit) | 12/12 | Source verified | Live webhook contract, HTTP adapter and concurrency |
+| [WordPress AI Content Assistant](https://github.com/TahrimNaziat/wordpress-ai-content-assistant) | 7/7 | Source verified | WordPress form, nonce, capability and provider error handling |
+| [Laravel AI Document Extractor](https://github.com/TahrimNaziat/laravel-ai-document-extractor) | 8/8 | Documentation only; local prototype | Source publication, Laravel runtime and HTTP adapter |
+| [Business Automation Toolkit](https://github.com/TahrimNaziat/business-automation-toolkit) | 4/4 | Source verified | Real receiver contracts and crash/concurrency recovery |
+
+## Evidence
+
+- 52 isolated checks passed locally: 44 for the five source-published projects and eight for the unpublished extraction prototype.
+- PHP 8.4.24, Node.js 22.16.0 and Python 3.13.5 were used for the local checks.
+- Git blob hashes of 18 published executable, configuration, style and test files were compared with the tested local copies; all matched.
+- Gutenberg standalone PHP tests are restricted to CLI execution.
+- The WooCommerce fixture processes 30 unique synthetic orders twice, retaining exactly 30 records.
+- No live AI API requests were made during verification.
+
+Each published project provides reproduction instructions and a local test report. No live platform acceptance test, paid provider call, production deployment, commercial performance claim or accessibility certification is implied by these results.
+
+## Acceptance gate
+
+Use a disposable WordPress installation and synthetic content. Record actual WordPress, PHP, browser and plugin versions. Capture authentic editor and front-end screenshots, identify failures and repeat the affected checks after corrections. Test administrator-only functionality with a separate non-admin account. Do not use customer sites, private documents or real order records. Review any externally transmitted text and obtain authorization before a paid provider request.
