@@ -19,6 +19,7 @@ These are original AI-assisted engineering samples. They are not previous commer
 - PHP 8.4.24, Node.js 22.16.0 and Python 3.13.5 were used for the local checks.
 - Git blob hashes of 18 published executable, configuration, style and test files were compared with the tested local copies; all matched.
 - Gutenberg standalone PHP tests are restricted to CLI execution.
+- Three additional standalone Chromium viewport scenarios passed at 375px, 768px and 1280px using the real PHP template and CSS with WordPress API doubles. See [browser smoke-test evidence](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit/blob/main/BROWSER-TESTS.md). These are separate from the 52 isolated checks; live editor and theme tests remain pending.
 - The WooCommerce fixture processes 30 unique synthetic orders twice, retaining exactly 30 records.
 - No live AI API requests were made during verification.
 
