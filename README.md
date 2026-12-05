@@ -18,6 +18,9 @@ I help businesses maintain secure, reliable WordPress websites, solve complex pr
 - [WordPress Diagnostics Toolkit](https://github.com/TahrimNaziat/wordpress-diagnostics-toolkit) — read-only administrator health checks, capability-based access and isolated PHP classification tests.
 - [WooCommerce Integration Toolkit](https://github.com/TahrimNaziat/woocommerce-integration-toolkit) — signed webhook validation, minimal order snapshots and duplicate/out-of-order handling; a local test processes 30 synthetic orders twice without duplicate records.
 
+- [WordPress AI Content Assistant](https://github.com/TahrimNaziat/wordpress-ai-content-assistant) — consent-gated AI draft preview, bounded requests and response validation; seven isolated checks.
+- [Business Automation Toolkit](https://github.com/TahrimNaziat/business-automation-toolkit) — Python/SQLite delivery demo with duplicate detection, bounded retries and uncertain-outcome handling; four local tests.
+
 These are original AI-assisted portfolio samples. Live WordPress/WooCommerce integration testing remains pending.
 
 Most commercial work is confidential. I do not publish client code, credentials or proprietary application source.
