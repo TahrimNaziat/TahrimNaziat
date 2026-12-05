@@ -16,10 +16,10 @@ I help businesses maintain secure, reliable WordPress websites, solve complex pr
 - [Gutenberg Notice Toolkit](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit) — original portfolio sample for the WordPress block editor. Includes a React-based editor, server-side rendering and isolated regression checks. Includes [offline browser verification](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit/blob/main/BROWSER-TESTS.md) at three viewport sizes. A [disposable WordPress Playground demo](https://playground.wordpress.net/?blueprint-url=https%3A%2F%2Fraw.githubusercontent.com%2FTahrimNaziat%2Fwordpress-gutenberg-toolkit%2Fmain%2Fblueprint.json) is available as a published setup configuration; live execution and editor acceptance remain pending.
 
 - [WordPress Diagnostics Toolkit](https://github.com/TahrimNaziat/wordpress-diagnostics-toolkit) — read-only administrator health checks, capability-based access and isolated PHP classification tests.
-- [WooCommerce Integration Toolkit](https://github.com/TahrimNaziat/woocommerce-integration-toolkit) — signed webhook validation, minimal order snapshots and duplicate/out-of-order handling; a local test processes 30 synthetic orders twice without duplicate records.
+- [WooCommerce Integration Toolkit](https://github.com/TahrimNaziat/woocommerce-integration-toolkit) — signed webhook validation, minimal order snapshots and duplicate/out-of-order handling; four concurrent workers process 120 synthetic deliveries while retaining 30 unique orders.
 
 - [WordPress AI Content Assistant](https://github.com/TahrimNaziat/wordpress-ai-content-assistant) — consent-gated AI draft preview, bounded requests and response validation; seven isolated checks.
-- [Business Automation Toolkit](https://github.com/TahrimNaziat/business-automation-toolkit) — Python/SQLite delivery demo with duplicate detection, bounded retries and uncertain-outcome handling; four local tests.
+- [Business Automation Toolkit](https://github.com/TahrimNaziat/business-automation-toolkit) — Python/SQLite delivery demo with duplicate detection, bounded retries and uncertain-outcome handling; five local tests, including a real child-process interruption fixture.
 
 These are original AI-assisted portfolio samples. Live platform integration testing remains pending. See [portfolio verification and limitations](PORTFOLIO-STATUS.md) for reproducible test evidence and current readiness.
 
