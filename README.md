@@ -13,7 +13,7 @@ I help businesses maintain secure, reliable WordPress websites, solve complex pr
 
 ## Selected work
 
-- [Gutenberg Notice Toolkit](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit) — original portfolio sample for the WordPress block editor. Includes a React-based editor, server-side rendering and isolated regression checks. Full WordPress acceptance testing is pending.
+- [Gutenberg Notice Toolkit](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit) — original portfolio sample for the WordPress block editor. Includes a React-based editor, server-side rendering and isolated regression checks. Includes [offline browser verification](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit/blob/main/BROWSER-TESTS.md) at three viewport sizes. Full WordPress acceptance testing is pending.
 
 - [WordPress Diagnostics Toolkit](https://github.com/TahrimNaziat/wordpress-diagnostics-toolkit) — read-only administrator health checks, capability-based access and isolated PHP classification tests.
 - [WooCommerce Integration Toolkit](https://github.com/TahrimNaziat/woocommerce-integration-toolkit) — signed webhook validation, minimal order snapshots and duplicate/out-of-order handling; a local test processes 30 synthetic orders twice without duplicate records.
