@@ -25,6 +25,10 @@ These are original AI-assisted engineering samples. They are not previous commer
 
 Each published project provides reproduction instructions and a local test report. No live platform acceptance test, paid provider call, production deployment, commercial performance claim or accessibility certification is implied by these results.
 
+## Interactive Gutenberg demonstration
+
+A [Playground Blueprint](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit/blob/main/blueprint.json) and [reviewer acceptance checklist](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit/blob/main/ACCEPTANCE.md) are published. The setup is designed to install the plugin and assert registration, saved content and PHP rendering in WordPress. Actual execution and editor save/reload verification are pending.
+
 ## Acceptance gate
 
 Use a disposable WordPress installation and synthetic content. Record actual WordPress, PHP, browser and plugin versions. Capture authentic editor and front-end screenshots, identify failures and repeat the affected checks after corrections. Test administrator-only functionality with a separate non-admin account. Do not use customer sites, private documents or real order records. Review any externally transmitted text and obtain authorization before a paid provider request.
