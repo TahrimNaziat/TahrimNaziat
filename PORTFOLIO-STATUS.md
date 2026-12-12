@@ -1,6 +1,6 @@
 # Portfolio verification
 
-**Verification date:** 2026-12-05
+**Baseline verification:** 2026-12-05 · **Additional hosting sample verification:** 2026-12-12
 
 These are original AI-assisted engineering samples. They are not previous commercial engagements or production-ready products.
 
@@ -28,6 +28,13 @@ Each published project provides reproduction instructions and a local test repor
 ## Interactive Gutenberg demonstration
 
 A [Playground Blueprint](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit/blob/main/blueprint.json) and [reviewer acceptance checklist](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit/blob/main/ACCEPTANCE.md) are published. The setup is designed to install the plugin and assert registration, saved content and PHP rendering in WordPress. Actual execution and editor save/reload verification are pending.
+
+## Hosting maintenance readiness (2026-12-12)
+
+- Standalone PHP 8.1+ example in [WordPress Diagnostics Toolkit](https://github.com/TahrimNaziat/wordpress-diagnostics-toolkit#hosting-maintenance-readiness-example), separate from the plugin runtime.
+- PHP 8.4.24 CLI: two syntax checks and 12/12 isolated tests passed. Both published source/test Git blob hashes match the tested local files.
+- Synthetic inventory only; flags stale or unknown backup/restore evidence and approaching or overdue renewals. Example calendar-day policies are not SLA guarantees. No live hosting checks, provider integration, credential access or production changes were performed.
+- These 12 additional checks are separate from the baseline counts above.
 
 ## Acceptance gate
 
