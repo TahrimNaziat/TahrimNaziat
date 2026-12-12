@@ -1,6 +1,6 @@
 # Tahrim Naziat
 
-**WordPress & WooCommerce Developer | PHP, Full-Stack Development & Integrations**
+**WordPress & WooCommerce Developer | PHP, Hosting Operations & Integrations**
 
 I help businesses maintain secure, reliable WordPress websites, solve complex production issues and develop custom functionality. My freelance career on Upwork began in 2012.
 
@@ -8,6 +8,7 @@ I help businesses maintain secure, reliable WordPress websites, solve complex pr
 
 - **WordPress and WooCommerce:** custom plugins, themes, checkout troubleshooting and maintenance.
 - **Application reliability:** PHP, MySQL, PostgreSQL, Linux, Nginx, Redis, backups and controlled deployments.
+- **Hosting operations:** approximately two years running a small hosting business supporting 50+ websites and 15+ customers; VPS and dedicated servers, WHMCS, WHM/cPanel, Proxmox, billing, renewals, refunds and ticket/email support. Experience coordinating employees and developers in a small-business setting.
 - **Full-stack development:** Laravel, React, TypeScript, REST APIs and webhooks.
 - **Responsible AI-assisted development:** review, test and document code before deployment.
 
@@ -15,7 +16,7 @@ I help businesses maintain secure, reliable WordPress websites, solve complex pr
 
 - [Gutenberg Notice Toolkit](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit) — original portfolio sample for the WordPress block editor. Includes a React-based editor, server-side rendering and isolated regression checks. Includes [offline browser verification](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit/blob/main/BROWSER-TESTS.md) at three viewport sizes. A [disposable WordPress Playground demo](https://playground.wordpress.net/?blueprint-url=https%3A%2F%2Fraw.githubusercontent.com%2FTahrimNaziat%2Fwordpress-gutenberg-toolkit%2Fmain%2Fblueprint.json) is available as a published setup configuration; live execution and editor acceptance remain pending.
 
-- [WordPress Diagnostics Toolkit](https://github.com/TahrimNaziat/wordpress-diagnostics-toolkit) — read-only administrator health checks, capability-based access and isolated PHP classification tests.
+- [WordPress Diagnostics Toolkit](https://github.com/TahrimNaziat/wordpress-diagnostics-toolkit) — read-only administrator health checks, capability-based access and isolated PHP classification tests. Includes an [offline hosting maintenance readiness example](https://github.com/TahrimNaziat/wordpress-diagnostics-toolkit#hosting-maintenance-readiness-example) with 12 passing checks for backup and restore-test evidence, renewal deadlines and missing records.
 - [WooCommerce Integration Toolkit](https://github.com/TahrimNaziat/woocommerce-integration-toolkit) — signed webhook validation, minimal order snapshots and duplicate/out-of-order handling; four concurrent workers process 120 synthetic deliveries while retaining 30 unique orders.
 
 - [WordPress AI Content Assistant](https://github.com/TahrimNaziat/wordpress-ai-content-assistant) — consent-gated AI draft preview, bounded requests and response validation; seven isolated checks.
