@@ -1,0 +1,41 @@
+name: Refresh GitLab activity
+
+on:
+  schedule:
+    - cron: '23 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/gitlab-activity.yml'
+      - 'scripts/update-gitlab-activity.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gitlab-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'TahrimNaziat/TahrimNaziat'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Run offline checks
+        run: node scripts/update-gitlab-activity.mjs --self-test
+      - name: Fetch public GitLab counts and render
+        run: node scripts/update-gitlab-activity.mjs
+      - name: Publish changed image as automation bot
+        run: |
+          git add -- assets/gitlab-activity.svg
+          if git diff --cached --quiet; then
+            echo "No dashboard change"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "chore: refresh public GitLab activity"
+          git push origin HEAD:main

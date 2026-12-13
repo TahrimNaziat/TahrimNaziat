@@ -26,6 +26,16 @@ These are original AI-assisted portfolio samples. Live platform integration test
 
 Most commercial work is confidential. I do not publish client code, credentials or proprietary application source.
 
+## Development activity across GitHub and GitLab
+
+My commercial and personal development work spans both platforms. I have been a GitLab member since September 2022, and my freelance career began in 2012.
+
+[GitHub profile and contribution calendar](https://github.com/TahrimNaziat) · [GitLab profile](https://gitlab.com/webmaster184)
+
+[![GitLab public contribution calendar and aggregate totals](assets/gitlab-activity.svg)](https://gitlab.com/webmaster184)
+
+The GitLab dashboard uses publicly available daily contribution totals and is configured for daily refresh via [GitHub Actions](https://github.com/TahrimNaziat/TahrimNaziat/actions/workflows/gitlab-activity.yml). Contributions include issues, merge requests, pushes and comments, not just commits. The image shows its date range; if the data source is unavailable, the previous snapshot is retained. GitHub's native calendar remains separate. No client code, repository names, private credentials or personal customer records are imported. Automated dashboard updates are attributed to the GitHub Actions bot, not presented as personal engineering work.
+
 ## Certifications
 
 Google Cybersecurity Certificate · Meta Full-Stack Engineer · Meta Back-End Developer · Meta Front-End Developer
