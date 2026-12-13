@@ -2,7 +2,7 @@
 
 **Baseline verification:** 2026-12-05 · **Additional hosting sample verification:** 2026-12-12
 
-These are original AI-assisted engineering samples. They are not previous commercial engagements or production-ready products.
+This page records original AI-assisted engineering samples and community-edition preparation. The published samples are not previous commercial engagements or production-ready products.
 
 | Project | Isolated checks passed | Publication | Outstanding validation |
 |---|---:|---|---|
@@ -12,6 +12,14 @@ These are original AI-assisted engineering samples. They are not previous commer
 | [WordPress AI Content Assistant](https://github.com/TahrimNaziat/wordpress-ai-content-assistant) | 7/7 | Source verified | WordPress form, nonce, capability and provider error handling |
 | [Laravel AI Document Extractor](https://github.com/TahrimNaziat/laravel-ai-document-extractor) | 8/8 | Documentation only; local prototype | Source publication, Laravel runtime and HTTP adapter |
 | [Business Automation Toolkit](https://github.com/TahrimNaziat/business-automation-toolkit) | 5/5 | Source verified | Real receiver contracts, operational reconciliation and multi-worker recovery |
+
+| [WP Security Audit Toolkit](https://github.com/TahrimNaziat/wp-security-audit-toolkit) | 19/19 | GPL development preview; source verified | Real WordPress, multisite, compatibility and browser acceptance |
+| [ReplyWing Community](https://github.com/TahrimNaziat/replywing-community) | Not yet verified | Documentation preview | Source review, license, offline demo, Laravel runtime and application tests |
+
+## New projects (2026-12-14)
+
+- WP Security Audit Toolkit: five local configuration checks, 13 isolated policy tests and six simulated WordPress admin assertions; four PHP lint checks recorded in [test evidence](https://github.com/TahrimNaziat/wp-security-audit-toolkit/blob/main/TEST-RESULTS.md). These 19 checks are separate from the historical baseline totals. No live-site assessment or complete vulnerability/malware detection is claimed.
+- ReplyWing Community: [release status](https://github.com/TahrimNaziat/replywing-community/blob/main/docs/RELEASE-STATUS.md) documents the public preparation stage. The original commercial application is not published here; no runnable community release or application test result is claimed.
 
 ## Evidence
 

@@ -14,6 +14,9 @@ I help businesses maintain secure, reliable WordPress websites, solve complex pr
 
 ## Selected work
 
+- [WP Security Audit Toolkit](https://github.com/TahrimNaziat/wp-security-audit-toolkit) — free, open-source WordPress security configuration review with five read-only checks, administrator-only access and 19 passing isolated tests. Development preview; real WordPress integration testing remains pending.
+- [ReplyWing Community](https://github.com/TahrimNaziat/replywing-community) — community edition of my independently developed Laravel/Livewire customer-support application, designed for AI-assisted suggestions and human-reviewed response workflows. Public architecture and project documentation are available; reviewed application source and offline demo are in preparation.
+
 - [Gutenberg Notice Toolkit](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit) — original portfolio sample for the WordPress block editor. Includes a React-based editor, server-side rendering and isolated regression checks. Includes [offline browser verification](https://github.com/TahrimNaziat/wordpress-gutenberg-toolkit/blob/main/BROWSER-TESTS.md) at three viewport sizes. A [disposable WordPress Playground demo](https://playground.wordpress.net/?blueprint-url=https%3A%2F%2Fraw.githubusercontent.com%2FTahrimNaziat%2Fwordpress-gutenberg-toolkit%2Fmain%2Fblueprint.json) is available as a published setup configuration; live execution and editor acceptance remain pending.
 
 - [WordPress Diagnostics Toolkit](https://github.com/TahrimNaziat/wordpress-diagnostics-toolkit) — read-only administrator health checks, capability-based access and isolated PHP classification tests. Includes an [offline hosting maintenance readiness example](https://github.com/TahrimNaziat/wordpress-diagnostics-toolkit#hosting-maintenance-readiness-example) with 12 passing checks for backup and restore-test evidence, renewal deadlines and missing records.
@@ -22,7 +25,7 @@ I help businesses maintain secure, reliable WordPress websites, solve complex pr
 - [WordPress AI Content Assistant](https://github.com/TahrimNaziat/wordpress-ai-content-assistant) — consent-gated AI draft preview, bounded requests and response validation; seven isolated checks.
 - [Business Automation Toolkit](https://github.com/TahrimNaziat/business-automation-toolkit) — Python/SQLite delivery demo with duplicate detection, bounded retries and uncertain-outcome handling; five local tests, including a real child-process interruption fixture.
 
-These are original AI-assisted portfolio samples. Live platform integration testing remains pending. See [portfolio verification and limitations](PORTFOLIO-STATUS.md) for reproducible test evidence and current readiness.
+These projects include original AI-assisted engineering samples and community-edition development work. Live platform integration testing remains pending where noted. See [portfolio verification and limitations](PORTFOLIO-STATUS.md) for reproducible test evidence and current readiness.
 
 Most commercial work is confidential. I do not publish client code, credentials or proprietary application source.
 
