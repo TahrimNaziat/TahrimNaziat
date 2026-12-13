@@ -43,4 +43,6 @@ The GitLab dashboard uses publicly available daily contribution totals and is co
 
 Google Cybersecurity Certificate · Meta Full-Stack Engineer · Meta Back-End Developer · Meta Front-End Developer
 
+[View my verified digital credentials on Credly](https://www.credly.com/users/tahrim)
+
 [Upwork profile](https://www.upwork.com/freelancers/~013274e6b00cc93eed)
